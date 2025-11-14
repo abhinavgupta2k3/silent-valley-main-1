@@ -1861,7 +1861,7 @@
 
      {
      id: 168,
-      name: "wild raw honey -small bees-മൺപുറ്റ തേൻ ",
+      name: "wild raw honey -big bees-മൺപുറ്റ തേൻ ",
      price:950,
      quantity: "250g ",
       defaultImage: "./assets/images/products/m3-removebg-preview.png",
@@ -1871,7 +1871,7 @@
 
      {
      id: 168,
-      name: "wild raw honey -small bees-മൺപുറ്റ തേൻ  ",
+      name: "wild raw honey -big bees-മൺപുറ്റ തേൻ  ",
      price:380,
      quantity: "100g ",
       defaultImage: "./assets/images/products/m4-removebg-preview.png",
